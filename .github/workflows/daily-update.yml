@@ -69,7 +69,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.172.4'  # version fixée : 'latest' a cassé le build (0.174.0)
           extended: true
 
       # 7. Build du site
